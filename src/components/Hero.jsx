@@ -16,7 +16,6 @@ const Hero = () => {
 
     const roles = [
         'Software Engineer',
-        'Full-Stack Developer',
         'Backend Developer'
     ];
 
@@ -108,9 +107,9 @@ const Hero = () => {
                             className="hero-description slide-in-right"
                             style={{ animationDelay: '0.4s' }}
                         >
-                            Software Engineer focused on
-                            building practical and modern
-                            web applications.
+                            Computer Engineering graduate focused on backend development,
+                            with hands-on experience building web APIs using C#,
+                            ASP.NET Core, and SQL Server.
                         </p>
 
                         {/* Social & CV Icons */}
@@ -136,7 +135,7 @@ const Hero = () => {
                             {/* LinkedIn */}
                             <a
                                 ref={linkedInBtnRef}
-                                href="https://www.linkedin.com/in/rawan-shakkah-/"
+                                href="https://www.linkedin.com/in/rawan-shaqaqha-/"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="hero-icon-button"

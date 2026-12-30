@@ -11,6 +11,7 @@ const CARDS_PER_PAGE = 3;
 const projectImages = {
     1: '/images/network-monitoring.png',
     2: '/images/rag-chatbot.png',
+    3: '/images/employee-management.png',
 };
 const Projects = () => {
     const [activeTab, setActiveTab] = useState('top');

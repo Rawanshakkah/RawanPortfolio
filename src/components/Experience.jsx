@@ -5,9 +5,25 @@ import './Experience.css';
 const trainings = [
     {
         id: 1,
+        title: 'Full Stack Development Bootcamp',
+        organization: 'Code Circle',
+        date: 'November 2026 – Present',
+        description:
+            'Participating in a structured full-stack development bootcamp, building programming foundations in C# and Object-Oriented Programming (OOP), learning LINQ for data querying, and exploring backend web development with ASP.NET Core Web API.',
+        skills: [
+            'C#',
+            'OOP',
+            'LINQ',
+            'ASP.NET Core Web API',
+            'Entity Framework Core',
+        ],
+    },
+    {
+        id: 2,
         title: 'Python Programming',
         organization:
             'Dot Jordan – Ministry of Digital Economy and Entrepreneurship & UNICEF',
+        date: 'July 2026 – September 2026',
         description:
             'Practical training in Python programming, object-oriented programming, databases, and web development. Built desktop applications using Tkinter and web applications using Flask.',
         skills: [
@@ -16,9 +32,10 @@ const trainings = [
         ],
     },
     {
-        id: 2,
+        id: 3,
         title: 'Network Engineering',
         organization: 'STS – Specialized Technical Services',
+        date: 'February 2026 – June 2026',
         description:
             'Hands-on training in enterprise networking, network configuration, troubleshooting, and firewall security. Practiced network scenarios and connectivity testing using simulation tools.',
         skills: [
@@ -28,7 +45,7 @@ const trainings = [
         ],
     },
     {
-        id: 3,
+        id: 4,
         title: 'Web Development',
         organization:
             'Hisham Hijjawi Scientific Incubator – Yarmouk University',
@@ -114,6 +131,12 @@ const Experience = () => {
                                 <h4 className="experience-organization">
                                     {training.organization}
                                 </h4>
+
+                                {training.date && (
+                                    <p className="experience-description">
+                                        {training.date}
+                                    </p>
+                                )}
 
                                 <p className="experience-description">
                                     {training.description}

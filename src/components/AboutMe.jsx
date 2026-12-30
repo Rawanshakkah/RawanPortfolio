@@ -1,3 +1,4 @@
+
 import { useEffect, useRef } from 'react';
 import profileImg from '../assets/rawan-profile.webp';
 import './AboutMe.css';
@@ -34,18 +35,13 @@ const AboutMe = () => {
             ref={sectionRef}
             aria-label="About Rawan Shaqaqha"
         >
-            {/* Background accents */}
             <div className="am-bg-blob am-blob-1" />
             <div className="am-bg-blob am-blob-2" />
 
             <div className="container am-outer">
-
-                {/* Introduction + Photo */}
                 <div className="am-top-row am-reveal">
 
-                    {/* Left — Text */}
                     <div className="am-left">
-
                         <span className="am-eyebrow">
                             <i className="bx bx-user-circle" />
                             About Me
@@ -65,19 +61,21 @@ const AboutMe = () => {
                         </div>
 
                         <p className="am-bio">
-                            I am a <strong>Software Engineer</strong> and
-                            Computer Engineering graduate with a focus on
-                            <strong> Full-Stack Development</strong>. I enjoy
-                            building practical web applications and backend
-                            services using C#, ASP.NET Core, React, Python,
-                            and SQL.
+                            I am a Computer Engineering graduate from
+                            <strong> Yarmouk University</strong>, with a
+                            strong interest in <strong>Software Engineering
+                            </strong> and a focus on <strong>Backend Development</strong>.
+                            I have been developing my backend skills using technologies
+                            such as C#, ASP.NET Core, and SQL Server, applying them 
+                            through practical projects.
                         </p>
 
                         <p className="am-bio">
-                            I am continuously learning and improving my skills
-                            by building real projects, exploring new
-                            technologies, and turning ideas into
-                            well-structured and reliable applications.
+                            I enjoy solving problems, learning new
+                            technologies, and applying my knowledge through
+                            practical projects. I am continuously working
+                            on improving my technical skills and growing
+                            as a software engineer.
                         </p>
 
                         <div className="am-quick-tags">
@@ -87,8 +85,8 @@ const AboutMe = () => {
                             </span>
 
                             <span className="am-tag">
-                                <i className="bx bx-layer" />
-                                Full-Stack Development
+                                <i className="bx bx-server" />
+                                Backend Development
                             </span>
 
                             <span className="am-tag">
@@ -103,10 +101,8 @@ const AboutMe = () => {
                         </div>
                     </div>
 
-                    {/* Right — Photo */}
                     <div className="am-right">
                         <div className="am-photo-frame">
-
                             <img
                                 src={profileImg}
                                 alt="Rawan Shaqaqha"
@@ -120,12 +116,10 @@ const AboutMe = () => {
 
                             <div className="am-photo-deco am-deco-1" />
                             <div className="am-photo-deco am-deco-2" />
-
                         </div>
                     </div>
 
                 </div>
-
             </div>
         </section>
     );

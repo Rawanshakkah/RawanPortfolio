@@ -1,9 +1,23 @@
 {
   "projects": [
     {
+      "id": 3,
+      "title": "Employee Management System",
+      "description": "A RESTful API for managing employees and departments, featuring CRUD operations, search, filtering, sorting, pagination, JWT authentication, and role-based authorization. Built with ASP.NET Core, EF Core, and SQL Server.",
+      "tech": [
+        "C#",
+        "ASP.NET Core API",
+        "EF Core",
+        "SQL Server",
+        "JWT",
+        "REST API"
+      ],
+      "github": "https://github.com/Rawanshakkah/EmployeeManagementSystem"
+    },
+    {
       "id": 1,
       "title": "Network Monitoring & Traffic Testing System",
-      "description": "A machine learning-based network intrusion detection system that analyzes network traffic and identifies potential cyberattacks using the CIC-IDS2017 dataset.",
+      "description": "A machine learning-based intrusion detection system that analyzes network traffic and identifies potential cyberattacks using the CIC-IDS2017 dataset.",
       "tech": [
         "Python",
         "Machine Learning",
@@ -15,7 +29,7 @@
     {
       "id": 2,
       "title": "RAG Chatbot",
-      "description": "An intelligent document-based chatbot that retrieves relevant information from PDF files and generates accurate answers using Retrieval-Augmented Generation.",
+      "description": "A document-based chatbot that retrieves relevant information from PDF files and generates answers using Retrieval-Augmented Generation (RAG).",
       "tech": [
         "Python",
         "Flask",

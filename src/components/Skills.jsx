@@ -28,18 +28,7 @@ const Skills = () => {
                     name: 'React',
                     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg',
                 },
-                {
-                    name: 'TypeScript',
-                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg',
-                },
-                {
-                    name: 'Bootstrap',
-                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg',
-                },
-                {
-                    name: 'Tailwind CSS',
-                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg',
-                },
+
             ],
         },
 
@@ -48,25 +37,31 @@ const Skills = () => {
             icon: 'bx bx-server',
             skills: [
                 {
-                    name: 'C#',
-                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg',
-                },
-                {
-                    name: 'ASP.NET Core',
+                    name: 'ASP.NET Core Web API',
                     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg',
                 },
                 {
                     name: 'Entity Framework Core',
                     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg',
                 },
+
                 {
-                    name: 'REST API',
+                    name: 'REST APIs',
                     iconClass: 'bx bx-plug',
                 },
                 {
-                    name: 'Flask',
-                    icon: 'https://cdn.simpleicons.org/flask/000000',
+                    name: 'JWT',
+                    iconClass: 'bx bx-shield-quarter',
                 },
+                {
+                    name: 'DI',
+                    iconClass: 'bx bx-cog',
+                },
+                {
+                    name: 'LINQ',
+                    iconClass: 'bx bx-filter-alt',
+                },
+
             ],
         },
 
@@ -74,6 +69,10 @@ const Skills = () => {
             title: 'Programming Languages',
             icon: 'bx bx-code-curly',
             skills: [
+                {
+                    name: 'C#',
+                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg',
+                },
                 {
                     name: 'Python',
                     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg',
@@ -105,6 +104,14 @@ const Skills = () => {
             icon: 'bx bx-wrench',
             skills: [
                 {
+                    name: 'Visual Studio',
+                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg',
+                },
+                {
+                    name: 'VS Code',
+                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg',
+                },
+                {
                     name: 'Git',
                     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg',
                 },
@@ -112,16 +119,14 @@ const Skills = () => {
                     name: 'GitHub',
                     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg',
                 },
-
                 {
-                    name: 'Docker',
-                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg',
+                    name: 'Swagger',
+                    iconClass: 'bx bx-file',
                 },
                 {
-                    name: 'Linux',
-                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg',
+                    name: 'Postman',
+                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg',
                 },
-
             ],
         },
 
