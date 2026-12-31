@@ -224,3 +224,10 @@
     opacity: 0.6;
     cursor: not-allowed;
 }
+
+/* ===== Dark mode ===== */
+body.dark-mode .contact-section {
+    --text-color: #f8fafc;
+    --card-bg: #1e293b;
+    --input-bg: #0f172a;
+}

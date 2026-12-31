@@ -93,39 +93,44 @@
 }
 
 .am-heading-wrapper {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  margin-bottom: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    margin-bottom: 1.4rem;
 }
 
 .am-heading {
-  font-size: clamp(2rem, 4vw, 3rem);
-  font-weight: 800;
-  color: #0f172a;
-  line-height: 1.15;
-  margin-bottom: 0; /* Handled by wrapper gap */
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.15;
+    margin-bottom: 0;
+    /* Handled by wrapper gap */
 }
 
 .am-name-highlight {
-  background: linear-gradient(135deg, #857a03 0%, #201f01 50%, #8d7b00 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+    background: linear-gradient(135deg, #857a03 0%, #201f01 50%, #8d7b00 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
 }
 
-.am-nickname ,.am-nickname a{
-  font-size: clamp(1.5rem, 3vw, 1.15rem);
-  font-weight: 900;
-  color: #4b5766; 
-  font-family: monospace; 
-  letter-spacing: 0.05em;
-  text-decoration: none;
-  display: inline-block; /* Crucial for transform to work */
-  transition: transform 0.2s ease, text-decoration 0.2s ease;
-  transform-origin: left center; /* Keeps scaling aligned to the left */
+.am-nickname,
+.am-nickname a {
+    font-size: clamp(1.5rem, 3vw, 1.15rem);
+    font-weight: 900;
+    color: #4b5766;
+    font-family: monospace;
+    letter-spacing: 0.05em;
+    text-decoration: none;
+    display: inline-block;
+    /* Crucial for transform to work */
+    transition: transform 0.2s ease, text-decoration 0.2s ease;
+    transform-origin: left center;
+    /* Keeps scaling aligned to the left */
 }
-.am-nickname:hover{
+
+.am-nickname:hover {
     transform: scale(1.1);
 }
 
@@ -416,4 +421,43 @@
     .am-photo-frame {
         height: 300px;
     }
+}
+
+/* ===== Dark mode ===== */
+body.dark-mode .am-heading,
+body.dark-mode .am-sub-heading,
+body.dark-mode .am-ach-text h4 {
+    color: var(--text-primary);
+}
+
+body.dark-mode .am-name-highlight {
+    background: linear-gradient(135deg, #fde68a 0%, #facc15 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+body.dark-mode .am-nickname,
+body.dark-mode .am-nickname a,
+body.dark-mode .am-bio,
+body.dark-mode .am-ach-text p {
+    color: var(--text-secondary);
+}
+
+body.dark-mode .am-bio strong {
+    color: var(--text-primary);
+}
+
+body.dark-mode .am-tag,
+body.dark-mode .am-ach-card,
+body.dark-mode .am-photo-badge {
+    background: var(--bg-tertiary);
+    border-color: var(--glass-border);
+}
+
+body.dark-mode .am-tag {
+    color: var(--text-secondary);
+}
+
+body.dark-mode .am-photo-badge {
+    color: #a5b4fc;
 }

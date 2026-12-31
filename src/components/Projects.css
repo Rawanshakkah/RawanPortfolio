@@ -624,3 +624,37 @@
         border-radius: 12px;
     }
 }
+
+/* ===== Dark mode ===== */
+body.dark-mode .projects-main-title {
+    background: linear-gradient(135deg, #f8fafc 0%, #cbd5e1 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+body.dark-mode .top-project-card,
+body.dark-mode .github-repo-card {
+    background: var(--bg-tertiary);
+}
+
+body.dark-mode .top-card-title,
+body.dark-mode .repo-name {
+    color: var(--text-primary);
+}
+
+body.dark-mode .projects-main-subtitle,
+body.dark-mode .projects-tab:not(.active),
+body.dark-mode .top-card-desc,
+body.dark-mode .repo-desc,
+body.dark-mode .repo-lang {
+    color: var(--text-secondary);
+}
+
+body.dark-mode .tech-tag {
+    color: #a5b4fc;
+    background: rgba(129, 140, 248, 0.15);
+}
+
+body.dark-mode .projects-tab:not(.active):hover {
+    background: rgba(255, 255, 255, 0.08);
+}
