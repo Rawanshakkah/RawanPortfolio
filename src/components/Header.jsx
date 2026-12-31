@@ -117,12 +117,11 @@ const Header = () => {
                         ))}
 
                         <a
-                            className="nav-cv-btn"
+                            className="nav-link nav-cv-link"
                             href="/CV.pdf"
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            <i className="bx bx-file"></i>
                             <span>CV</span>
                         </a>
 
@@ -172,12 +171,11 @@ const Header = () => {
                     ))}
 
                     <a
-                        className="nav-cv-btn"
+                        className="nav-link nav-cv-link"
                         href="/CV.pdf"
                         target="_blank"
                         rel="noopener noreferrer"
                     >
-                        <i className="bx bx-file"></i>
                         <span>CV</span>
                     </a>
 
