@@ -332,3 +332,23 @@
 .nav-mobile.open {
     background: var(--bg-primary);
 }
+
+/* CV button in the navbar */
+.nav-cv-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    height: 44px;
+    padding: 0 1.2rem;
+    flex-shrink: 0;
+    border-radius: var(--radius-lg);
+    background: var(--primary-gradient);
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.nav-cv-btn:hover {
+    filter: brightness(1.1);
+}

@@ -1,4 +1,3 @@
-
 import { useState, useEffect } from 'react';
 import './Header.css';
 
@@ -117,6 +116,16 @@ const Header = () => {
                             </button>
                         ))}
 
+                        <a
+                            className="nav-cv-btn"
+                            href="/CV.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <i className="bx bx-file"></i>
+                            <span>CV</span>
+                        </a>
+
                         {/* Dark Mode Button */}
                         <button
                             className="theme-toggle"
@@ -161,6 +170,16 @@ const Header = () => {
                             {section.label}
                         </button>
                     ))}
+
+                    <a
+                        className="nav-cv-btn"
+                        href="/CV.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <i className="bx bx-file"></i>
+                        <span>CV</span>
+                    </a>
 
                     {/* Dark Mode Button */}
                     <button
