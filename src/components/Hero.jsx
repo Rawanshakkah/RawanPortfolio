@@ -2,7 +2,7 @@
 import { useState, useEffect } from 'react';
 import { useMagnetic } from '../hooks/useMagnetic';
 import './Hero.css';
-import mainimg from '../assets/rawan-profile.webp';
+import mainimg from '../assets/rawan-photo.jpg';
 
 const Hero = () => {
     const gitHubBtnRef = useMagnetic(0.3);
