@@ -61,21 +61,18 @@ const AboutMe = () => {
                         </div>
 
                         <p className="am-bio">
-                            I am a Computer Engineering graduate from
-                            <strong> Yarmouk University</strong>, with a
-                            strong interest in <strong>Software Engineering
-                            </strong> and a focus on <strong>Backend Development</strong>.
-                            I have been developing my backend skills using technologies
-                            such as C#, ASP.NET Core, and SQL Server, applying them 
-                            through practical projects.
+                            I am a Computer Engineering graduate from <strong>Yarmouk University</strong>,
+                            focused on <strong>Backend Development</strong> and Software Engineering.
                         </p>
 
                         <p className="am-bio">
-                            I enjoy solving problems, learning new
-                            technologies, and applying my knowledge through
-                            practical projects. I am continuously working
-                            on improving my technical skills and growing
-                            as a software engineer.
+                            I work with C#, ASP.NET Core Web API, Entity Framework Core and SQL Server,
+                            and I have experience with React. Through academic and personal projects,
+                            I have built web applications, designed RESTful APIs and worked with databases.
+                        </p>
+
+                        <p className="am-bio">
+                            I am open to Junior Backend Developer and Junior Software Engineer opportunities.
                         </p>
 
                         <div className="am-quick-tags">

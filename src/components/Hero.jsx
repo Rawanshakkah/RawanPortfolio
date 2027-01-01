@@ -135,7 +135,7 @@ const Hero = () => {
                             {/* LinkedIn */}
                             <a
                                 ref={linkedInBtnRef}
-                                href="https://www.linkedin.com/in/rawan-shaqaqha-/"
+                                href="https://www.linkedin.com/in/rawan-shaqaqha/"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="hero-icon-button"

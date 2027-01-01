@@ -118,7 +118,7 @@ const Footer = () => {
                             </a>
 
                             <a
-                                href="https://www.linkedin.com/in/rawan-shakkah-/"
+                                href="https://www.linkedin.com/in/rawan-shaqaqha/"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 aria-label="LinkedIn"
